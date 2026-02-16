@@ -1,4 +1,3 @@
-from server import mcp
 import secrets
 import uuid
 from typing import Any, Dict
